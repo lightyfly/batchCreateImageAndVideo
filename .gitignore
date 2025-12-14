@@ -1,0 +1,28 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+out/
+*.log
+
+# editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# local env / settings
+*.env
+*.local
+*.env.local
+
+# caches
+*.cache
+.turbo/
+.parcel-cache/
+
+# misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
